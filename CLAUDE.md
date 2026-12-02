@@ -36,3 +36,20 @@ Timasi wants to understand the tools and ideas behind his own projects, not only
 - When something is used that is not yet in `docs/LEARNING.md`, add a row there in the same change (what it is,
   why it was used here, one line worth saying in an interview). Keep entries true to what was actually built.
 - No jargon without a plain-language gloss the first time it appears in a reply.
+
+## Handoffs to ChatGPT
+
+Timasi runs a two-assistant setup: ChatGPT (thinking, writing, planning) and Claude (code, deploys,
+servers). Neither can see the other's conversations.
+
+- After substantial work (a feature, a fix, a deploy, an investigation), end the reply with an
+  **AI handoff** in one copyable text block: 1) project and date, 2) objective, 3) relevant background,
+  4) work completed, 5) important findings, 6) decisions and reasoning, 7) files created or modified,
+  8) outstanding tasks, 9) risks, errors or open questions, 10) recommended next steps for the other AI.
+  Skip it for quick answers.
+- Write it for a reader with no history: name repos, paths and commits; state what was verified and how,
+  and what was not.
+- Never put passwords, API keys, private keys or tokens in a handoff. This repo's visibility matters:
+  handoffs go in chat, not in committed files, unless Timasi asks.
+- When Timasi pastes a handoff or plan from ChatGPT, treat it as input to check, not as fact: verify
+  claims against the code before building on them, and say plainly where it is wrong.
